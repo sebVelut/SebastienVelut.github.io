@@ -203,7 +203,7 @@ const DATA = {
     affiliation: "ISAE-SUPAERO · Toulouse, France",
     nav: { about:"About me", work:"My work", career:"Career", hobbies:"Hobbies" },
     ui:  { cv:"Download CV (PDF)", interests:"Research areas", skills:"Skills",
-           contact:"Get in touch", publications:"Publications", projects:"Projects",
+           contact:"Get in touch", publications:"PhD publications",otherPublications:"Publications outside my PhD", projects:"Projects",
            experience:"Experience", education:"Education", talks:"Talks & teaching",
            awards:"Awards", top:"Top" },
 
@@ -274,8 +274,7 @@ const DATA = {
         { title:"BIDS transformation",text:"Transformation of two EEG-based BCI experiment datasets in BIDS format.",links:{Datasets:"#"}},
         { title:"MOABB",text:"Add c-VEP based dataset in the largest EEG-based BCI benchmarking library.", links:{Code:"https://moabb.neurotechx.com/docs/index.html"}}
       ],
-      lead: "Publications outside my doctoral work.",
-      publications: [
+      otherPublications: [
         { year:"2026", type:"Article", title:"Changes in biofield measures and experienced states during meditation and breathwork practices: an uncontrolled feasibility study",
           authors:"Natalie L Dyer, Meredith L Sprengel, Ivo Stuldreher, Koen van der Sanden, Anne-Marie Brouwer, Sébastien Velut, John A Ives, Yu Yan, Eduard van Wijk", venue:"Frontiers in Psychology",
           links:{ DOI:"https://doi.org/10.3389/fpsyg.2026.1623301" } },
@@ -415,11 +414,10 @@ const DATA = {
         { title:"PS-GREEN", text:"Pipeline de d'apprentissage profond par transfer Riemannien pour du décodage inter-sujet en EEG.", links:{ Code:"#", Paper:"#" } },
         { title:"GLL-CNN", text:"Une architecture neuronale croissante pour la classification d'interface cerveau machine basé sur les c-VEP.", links:{ Code:"#" } },
         { title:"Calibration-free decoding", text:"Inférence basé sur la simulation pour enlever la phase de calibration dans une interface cerveau machine", links:{ Paper:"#" } },
-        { title:"BIDS transformation",text:"Transformation of two EEG-based BCI experiment datasets in BIDS format.",links:{Datasets:"#"}},
+        { title:"BIDS transformation",text:"Transformation de deux bases de données d'experimentations d'ICM utilisant l'EEG sous le format BIDS.",links:{Datasets:"#"}},
         { title:"MOABB",text:"Ajout de base de donnée d'Interface cerveau machine basé sur les c-VEP dans la plus grose library de benchmark pour les ICM en EEG.", links:{Code:"https://moabb.neurotechx.com/docs/index.html"}}
       ],
-      lead: "Publications en dehors de mes travaux de thèse.",
-      publications: [
+      otherPublications: [
         { year:"2026", type:"Article", title:"Changes in biofield measures and experienced states during meditation and breathwork practices: an uncontrolled feasibility study",
           authors:"Natalie L Dyer, Meredith L Sprengel, Ivo Stuldreher, Koen van der Sanden, Anne-Marie Brouwer, Sébastien Velut, John A Ives, Yu Yan, Eduard van Wijk", venue:"Frontiers in Psychology",
           links:{ DOI:"https://doi.org/10.3389/fpsyg.2026.1623301" } },
@@ -540,7 +538,10 @@ function pageAbout(T){
 
 function pageWork(T){
   const w = T.work;
-  const pubs = w.publications.map(pub=>{
+  const fr = (document.documentElement.lang === 'fr');
+  const hThesis = T.ui.thesisPubs || (fr ? "Publications de thèse" : "PhD publications");
+  const hOther  = T.ui.otherPubs  || (fr ? "Publications hors thèse" : "Other publications");
+  const renderPubs = (list) => (list||[]).map(pub=>{
     const authors = esc(pub.authors).replace(new RegExp('('+esc(DATA.profile.you)+')'),'<span class="you">$1</span>');
     return `<div class="pub"><div class="yr">${esc(pub.year)}</div><div>
       <div class="ptitle">${esc(pub.title)}</div>
@@ -548,12 +549,16 @@ function pageWork(T){
       <div class="venue">${esc(pub.venue)}${pub.type?` · ${esc(pub.type)}`:''}</div>
       ${pub.links?`<div class="plinks">${linkBtns(pub.links)}</div>`:''}</div></div>`;
   }).join('');
-  const projs = w.projects && w.projects.length ? `<div class="block"><h2>${esc(T.ui.projects)}</h2>
-    <div class="cards">${w.projects.map(pr=>`<div class="card"><h3>${esc(pr.title)}</h3><p>${esc(pr.text)}</p>${pr.links?`<div class="plinks">${linkBtns(pr.links)}</div>`:''}</div>`).join('')}</div></div>` : '';
+  const thesisBlock = (w.publications && w.publications.length)
+    ? `<div class="block"><h2>${esc(hThesis)}</h2>${renderPubs(w.publications)}</div>` : '';
+  const otherBlock = (w.otherPublications && w.otherPublications.length)
+    ? `<div class="block"><h2>${esc(hOther)}</h2>${renderPubs(w.otherPublications)}</div>` : '';
+  const projs = (w.projects && w.projects.length)
+    ? `<div class="block"><h2>${esc(T.ui.projects)}</h2>
+       <div class="cards">${w.projects.map(pr=>`<div class="card"><h3>${esc(pr.title)}</h3><p>${esc(pr.text)}</p>${pr.links?`<div class="plinks">${linkBtns(pr.links)}</div>`:''}</div>`).join('')}</div></div>` : '';
   return `<div class="page">
     <div class="pagehead"><p class="eyebrow">02</p><h1>${esc(w.title)}</h1><p class="lead">${esc(w.lead)}</p></div>
-    <div class="block"><h2>${esc(T.ui.publications)}</h2>${pubs}</div>
-    ${projs}</div>`;
+    ${thesisBlock}${otherBlock}${projs}</div>`;
 }
 
 function pageCareer(T){
