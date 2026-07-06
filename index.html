@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Sébastien — Personal site</title>
+<title>Sébastien - Personal site</title>
 
 <!-- =========================================================================
-     POLICES (Google Fonts) — pour en changer, voir --font-* dans le bloc VARIABLES.
+     POLICES (Google Fonts) - pour en changer, voir --font-* dans le bloc VARIABLES.
      ========================================================================= -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
 
 <style>
 /* =========================================================================
-   1) VARIABLES — COULEURS, POLICES, ESPACEMENTS. Change uniquement les valeurs.
+   1) VARIABLES - COULEURS, POLICES, ESPACEMENTS. Change uniquement les valeurs.
    ========================================================================= */
 :root{
   --bg:        #F4F5F2;   /* fond de la page          */
@@ -35,7 +35,7 @@
 }
 
 /* =========================================================================
-   2) STYLE — en principe, rien à modifier en dessous.
+   2) STYLE - en principe, rien à modifier en dessous.
    ========================================================================= */
 *{ box-sizing:border-box; }
 html{ scroll-behavior:smooth; }
@@ -171,7 +171,7 @@ footer a.top{ font-family:var(--font-mono); font-size:.8rem; }
 
 <script>
 /* =========================================================================
-   3) DATA — TON CONTENU, EN DEUX LANGUES.
+   3) DATA - TON CONTENU, EN DEUX LANGUES.
    - Tout l'anglais est dans DATA.en, tout le français dans DATA.fr.
    - Les deux blocs ont EXACTEMENT la même structure : édite-les en parallèle.
    - Ce qui ne dépend pas de la langue (nom, photo, liens, CV) est dans DATA.profile.
@@ -182,9 +182,9 @@ const DATA = {
 
   /* ---------- Infos indépendantes de la langue ---------- */
   profile: {
-    name: "Sébastien",
+    name: "Sébastien Velut",
     you: "Velut",          // nom de famille à mettre en gras dans les listes d'auteurs
-    photo: "",           // "photo.jpg" (fichier à côté du site) — vide = initiales
+    photo: "",           // "photo.jpg" (fichier à côté du site) - vide = initiales
     cv:   "CV_Sebastien_Velut.pdf",   // fichier PDF à côté du site (vide = pas de bouton)
     links: [
       { ic:"@",  label:"Email",          href:"mailto:sebvelut28@gmail.com" },
@@ -199,11 +199,11 @@ const DATA = {
      VERSION ANGLAISE
      ======================================================================= */
   en: {
-    role: "PhD Candidate — Deep Learning in Brain-Computer Interface",
+    role: "PhD Candidate - Deep Learning for Brain-Computer Interfaces",
     affiliation: "ISAE-SUPAERO · Toulouse, France",
     nav: { about:"About me", work:"My work", career:"Career", hobbies:"Hobbies" },
     ui:  { cv:"Download CV (PDF)", interests:"Research areas", skills:"Skills",
-           contact:"Get in touch", publications:"PhD publications",otherPublications:"Publications outside my PhD", projects:"Projects",
+           contact:"Get in touch", thesisPubs:"PhD publications", otherPubs:"Publications outside my PhD", projects:"Projects",
            experience:"Experience", education:"Education", talks:"Talks & teaching",
            awards:"Awards", top:"Top" },
 
@@ -212,18 +212,18 @@ const DATA = {
       title: "About me",
       lead: "PhD candidate working on EEG-based brain-computer interfaces, at the crossroads of signal processing, machine learning and neuroscience.",
       intro: [
-        "I am a third year PhD student between CNE (ISAE-SUPAERO) laboratory and LISN (INRIA-CNRS) laboratory on the topic: Understanding and addressing the inter-subject and inter-session variability in c-VEP based BCI.",
-        "I researched code-modulated visual evoked potential (c-VEP) based brain-computer interfaces, with a focus on inter-subject variability. I searched for combination of preprocessing steps and deep learning classfiers to either reduce the decrease in accuracy during transfer or to reduce the calibration phase without dropping the performance. I also search for neurophysiological predictors of the performance of the BCI. I played and used novel and innovative deep learning technology to understand and counter the variability like growing architecture or simulation based inference.",
-        "My work spans deep learning algorithms, deep Riemannian transfer learning, neurophysiological predictors of inter-subject variability, simulation-based inference for calibration-free decoding, and a growing neural-network architecture (GLL-CNN).",
-        "I am finishing my thesis and looking for a position that combines signal processing, machine learning and data analysis on applied domain like neuroscience, health care or video games. I am searching for a position mixing several domains of interest.",
+        "I am a third-year PhD student working jointly at the CNE laboratory (ISAE-SUPAERO) and the LISN laboratory (INRIA-CNRS), on the topic: understanding and addressing inter-subject and inter-session variability in c-VEP-based BCIs.",
+        "My research focuses on code-modulated visual evoked potential (c-VEP) based brain-computer interfaces, with an emphasis on inter-subject variability. I look for combinations of preprocessing steps and deep-learning classifiers that either limit the drop in accuracy during transfer or shorten the calibration phase without sacrificing performance. I also investigate neurophysiological predictors of BCI performance. To understand and counter this variability, I explore novel and innovative deep-learning approaches such as growing architectures and simulation-based inference.",
+        "My work spans deep-learning algorithms, deep Riemannian transfer learning, neurophysiological predictors of inter-subject variability, simulation-based inference for calibration-free decoding, and a growing neural-network architecture (GLL-CNN).",
+        "I am finishing my thesis and looking for a position that combines signal processing, machine learning and data analysis in an applied field such as neuroscience, healthcare or video games - ideally a role that bridges several of my areas of interest.",
       ],
-      interests: ["Brain-computer interfaces (EEG)","c-VEP","Inter-subject variability","Times-series","Data analysis",
-        "Transfer learning","Riemannian geometry","Simulation-based inference","Deep Learning", "Health care","Video games",
+      interests: ["Brain-computer interfaces (EEG)","c-VEP","Inter-subject variability","Time series","Data analysis",
+        "Transfer learning","Riemannian geometry","Simulation-based inference","Deep learning","Healthcare","Video games",
         "Neural networks","Signal processing"],
       skills: [
-        { group:"Languages & tools", items:["Python","PyTorch","Tensorflow","MNE-Python","WandB","LaTeX","Git","Java","C"] },
+        { group:"Languages & tools", items:["Python","PyTorch","TensorFlow","MNE-Python","WandB","LaTeX","Git","Java","C"] },
         { group:"Methods", items:["EEG signal processing","Riemannian geometry","Transfer learning","Simulation-based inference","Deep learning","Data analysis"] },
-        { group:"Soft skilss", items:["Teamwork","Stress management","Oral presentation","Project management","Autonomy","Decision making","Curiosity"]},
+        { group:"Soft skills", items:["Teamwork","Stress management","Oral presentation","Project management","Autonomy","Decision making","Curiosity"]},
         { group:"Languages", items:["French (native)","English (fluent)","German (beginner)", "Japanese (beginner)"] },
       ],
     },
@@ -234,7 +234,7 @@ const DATA = {
       lead: "Publications and research projects from my doctoral work.",
       publications: [
         { year:"2026", type:"Article", title:"Neurophysiological screening of individual variability for robust decoding in c-VEP-based BCI",
-          authors:"Velut Sébastien, Thielen Jordy, Chevallier Sylvain, Corsi Marie-Constance, Dehais Féréderic", venue:"Imaging Neuroscience",
+          authors:"Velut Sébastien, Thielen Jordy, Chevallier Sylvain, Corsi Marie-Constance, Dehais Frédéric", venue:"Imaging Neuroscience",
           links:{ DOI:"https://direct.mit.edu/imag/article/doi/10.1162/IMAG.a.1172/135435/Neurophysiological-screening-of-individual" } },
         { year:"2026", type:"Proceedings-Conference", title:"Fast-Calibrated c-VEP BCI with Comfort-Optimized Stimulation for Robust Control on Screen and Immersive VR Using Semi-Dry EEG",
           authors:"Frederic Dehais, Emilio Maggi, Jules Gomel, Juan Torre Tresols, Pietro Cimarosto, Sebastien Velut and Kalou Cabrera Castillos", venue:"10th Graz BCI Conference 2026",
@@ -257,7 +257,7 @@ const DATA = {
         { year:"2024", type:"Proceedings-Conference", title:"Deep Riemannian Neural Architectures for Domain Adaptation in Burst cVEP-based Brain Computer Interface",
           authors:"Velut Sébastien, Chevallier Sylvain, Corsi Marie-Constance, Dehais Frédéric", venue:"ESANN 2024 proceedings",
           links:{ DOI:"https://doi.org/10.14428/esann/2024.ES2024-112"} },
-        { year:"2024", type:"Poser-Conference", title:"Implementation of a passive code-VEP Brain Computer Interface with transparent flickers",
+        { year:"2024", type:"Poster-Conference", title:"Implementation of a passive code-VEP Brain Computer Interface with transparent flickers",
           authors:"Pietro Cimarosto, Kalou Cabrera Castillos, Sébastien Velut, Raphaëlle N Roy, Frédéric Dehais", venue:"CORTICO 2024",
           links:{ HAL:"https://hal.science/hal-05326338/document"} },
         { year:"2024", type:"Poster-Conference", title:"Passive code-VEP based Brain Computer Interface to tag attention",
@@ -271,8 +271,8 @@ const DATA = {
         { title:"PS-GREEN", text:"Deep Riemannian transfer-learning pipeline for cross-subject EEG decoding.", links:{ Code:"#", Paper:"#" } },
         { title:"GLL-CNN", text:"A growing neural-network architecture for c-VEP classification.", links:{ Code:"#" } },
         { title:"Calibration-free decoding", text:"Simulation-based inference to remove per-subject calibration.", links:{ Paper:"#" } },
-        { title:"BIDS transformation",text:"Transformation of two EEG-based BCI experiment datasets in BIDS format.",links:{Datasets:"#"}},
-        { title:"MOABB",text:"Add c-VEP based dataset in the largest EEG-based BCI benchmarking library.", links:{Code:"https://moabb.neurotechx.com/docs/index.html"}}
+        { title:"BIDS transformation",text:"Conversion of two EEG-based BCI experiment datasets into the BIDS format.",links:{Datasets:"#"}},
+        { title:"MOABB",text:"Added a c-VEP dataset to the largest EEG-based BCI benchmarking library.", links:{Code:"https://moabb.neurotechx.com/docs/index.html"}}
       ],
       otherPublications: [
         { year:"2026", type:"Article", title:"Changes in biofield measures and experienced states during meditation and breathwork practices: an uncontrolled feasibility study",
@@ -305,39 +305,64 @@ const DATA = {
     /* --- Page : Career --- */
     career: {
       title: "Career",
-      lead: "Professional experience, education and academic activities — including items that don't fit a one-page CV.",
+      lead: "Professional experience, education and academic activities.",
       experience: [
-        { period:"2022 — 2025", role:"PhD Candidate", org:"ISAE-SUPAERO", location:"Toulouse, FR",
-          points:["Designed EEG c-VEP decoding pipelines and cross-subject transfer methods.",
-                  "Developed the PS-GREEN pipeline and the GLL-CNN architecture.",
-                  "Supervised interns and collaborated with clinical teams."] },
-        { period:"Summer 2021", role:"Research intern", org:"Lab / Company", location:"City, FR",
-          points:["Short description of the mission (to replace)."] },
+        { period:"Nov. 2023 - Nov. 2026", role:"PhD Candidate", org:"ISAE-SUPAERO", location:"Toulouse, FR",
+          points:["Designed decoding pipelines for c-VEP-based BCIs (time-series data) and cross-subject transfer methods.",
+                  "Developed novel deep-learning architectures and frameworks.",
+                  "Teaching, oral presentations, article writing and team collaboration on GitHub projects.",
+                  "Conferences: ESANN, Graz BCI, IJCNN, CORTICO, NeuroErgonomics."] },
+        { period:"Oct. 2022 - Aug. 2023", role:"Data manager", org:"Institut Pasteur", location:"Paris, FR",
+          points:["Created and managed a database for a European project on autism, shared across clinical centres.",
+                  "Supported clinicians and researchers across Europe on the correct procedures for entering data and maintaining the database."] },
+        { period:"Apr. 2022 - Sep. 2022", role:"Final-year internship: emotion recognition with an IR camera", org:"TNO", location:"Soesterberg, NL",
+          points:["Developed algorithms to detect emotions from multimodal sensors using AI.",
+                  "Contributed to several projects across different fields.",
+                  "Collaborated with people from diverse backgrounds and co-wrote a scientific article."] 
+        },
+        {period:"Mar. 2021 - Jul. 2021", role:"Internship: BCI interface development", org:"ISAE-SUPAERO", location:"Toulouse, FR",
+          points:["Developed a C application to improve the performance of a BCI study.",
+                  "Built a BCI experiment in Unity for monitoring pilots' mental states.",
+                  "Collaborated with an external company."] 
+        },
+        {period:"Sep. 2020 - Feb. 2021", role:"Internship: scientific analysis of the X-IFU's performance", org:"IRAP", location:"Toulouse, FR",
+          points:["Studied the performance of the X-IFU for observing compact, bright astronomical objects.",
+                  "Studied, analysed and simulated spectra obtained with the X-IFU."] 
+        },
+        {period:"Mar. 2020 - Aug. 2021", role:"Internship: missile-duel simulation tool development", org:"MBDA", location:"Le Plessis-Robinson, FR",
+          points:["Studied the manoeuvring capacity (acceleration and deceleration) of an anti-ballistic missile.",
+                  "Simulated engagements and presented the results."] 
+        }
       ],
       education: [
-        { period:"2022 — 2025", degree:"PhD — Brain-Computer Interfaces", org:"ISAE-SUPAERO", location:"Toulouse, FR",
-          detail:"Thesis: inter-subject variability in passive and reactive c-VEP-based BCIs." },
-        { period:"2020 — 2022", degree:"MSc — (title)", org:"University / School", location:"City, FR",
-          detail:"Honours, specialisation, highlights (to replace)." },
+        { period:"Nov. 2023 - Nov. 2026", degree:"PhD - Informatics", org:"ISAE-SUPAERO", location:"Toulouse, FR",
+          detail:"Thesis: Understanding and addressing the inter-subject and inter-session variability in passive and reactive c-VEP-based BCIs."},
+        { period:"2018 - 2022", degree:"Engineering degree (Diplôme d'Ingénieur)", org:"ISAE-SUPAERO", location:"Toulouse, FR",
+          detail:"Generalist engineering curriculum with specialisations in astrophysics, neuroscience and artificial intelligence." },
+        { period:"2016 - 2018", degree:"Preparatory classes for the Grandes Écoles (CPGE)", org:"Lycée Carnot", location:"Dijon, FR",
+          detail:"Intensive preparation in mathematics and physics." },
       ],
       talks: [
-        { period:"2024", title:"Oral talk — inter-subject variability in c-VEP", org:"Conference X, City" },
-        { period:"2023", title:"Teaching assistant — Signal processing", org:"ISAE-SUPAERO" },
+        { period:"2026", title:"Poster - Future directions of simulation-based inference for c-VEP-based BCIs", org:"Graz BCI Conference 2026, Graz" },
+        { period:"2026", title:"Poster - A growing neural network to tackle subject variability", org:"IJCNN 2026, Maastricht" },
+        { period:"2026", title:"Poster - Simulation-based inference for c-VEP-based BCIs", org:"CORTICO 2026, Lille" },
+        { period:"2025", title:"Teaching", org:"Université Paris-Saclay and ISAE-SUPAERO" },
+        { period:"2024", title:"Oral talk - A deep Riemannian classifier for c-VEP-based BCIs", org:"ESANN 2024, Bruges" },
       ],
       awards: [
-        { period:"2023", title:"Grant / award (to replace)", org:"Organisation" },
+        { period:"2026", title:"Travel Award", org:"ENNS - IJCNN 2026" },
       ],
     },
 
     /* --- Page : Hobbies --- */
     hobbies: {
       title: "Hobbies",
-      lead: "A few things I enjoy outside the lab. (Replace with your own.)",
+      lead: "A few things I enjoy outside the lab.",
       items: [
-        { title:"Video games", text:"A sentence about what you like and why." },
-        { title:"Cooking", text:"A sentence about what you like and why." },
-        { title:"Sports", text:"A sentence about what you like and why." },
-        { title:"Crochet", text:"A sentence about what you like and why." },
+        { title:"Video games", text:"I love playing video games, alone or with friends. For me they are spaces where I can satisfy my curiosity, challenge my brain with puzzles, or find my way out of complex situations. Single-player titles such as Hollow Knight, Ori and the Blind Forest or Outer Wilds let me push myself, while team games like League of Legends, Far Far West or Baldur's Gate 3 force me to adapt my play to friends or strangers. Others, such as Mecha Chameleon, are a great outlet for creativity. In short, video games are a wonderful way to grow while exploring a thousand different worlds." },
+        { title:"Cooking", text:"Cooking is my second favourite hobby. I love eating new and different dishes from every origin, and that is exactly why I also love to cook. It lets me discover new recipes and unexpected combinations of ingredients I would never have guessed worked together. It has taught me the discipline of following each step while still leaving room to improvise. Best of all, I cook for the people I love - one of its greatest rewards." },
+        { title:"Sports", text:"What better motto than 'a healthy mind in a healthy body'? Sport pushes me to surpass myself and strengthens my mind. I used to play football, and for a few years basketball, judo and squash. These days I like running and weight training to stay healthy." },
+        { title:"Crochet", text:"Crochet is a hobby I picked up recently. It has taught me to keep trying and not give up when things get hard, to follow each step precisely, and to carry on even when I can't yet see a result. I love watching a creation slowly come to life." },
       ],
     },
   },
@@ -346,11 +371,11 @@ const DATA = {
      VERSION FRANÇAISE  (même structure que DATA.en)
      ======================================================================= */
   fr: {
-    role: "Doctorant — Interfaces Cerveau-Machine",
+    role: "Doctorant - Apprentissage profond pour les interfaces cerveau-machine",
     affiliation: "ISAE-SUPAERO · Toulouse, France",
     nav: { about:"À propos", work:"Mes travaux", career:"Parcours", hobbies:"Loisirs" },
     ui:  { cv:"Télécharger le CV (PDF)", interests:"Domaines de recherche", skills:"Compétences",
-           contact:"Me contacter", publications:"Publications", projects:"Projets",
+           contact:"Me contacter", thesisPubs:"Publications de thèse", otherPubs:"Publications hors thèse", projects:"Projets",
            experience:"Expérience", education:"Formation", talks:"Interventions & enseignement",
            awards:"Distinctions", top:"Haut" },
 
@@ -358,26 +383,28 @@ const DATA = {
       title: "À propos",
       lead: "Doctorant en interfaces cerveau-machine (EEG), au croisement du traitement du signal, de l'apprentissage automatique et des neurosciences.",
       intro: [
-        "Je travaille sur les interfaces cerveau-machine fondées sur les potentiels évoqués visuels modulés par code (c-VEP), avec un intérêt pour la variabilité inter-sujets et la réduction du temps de calibration.",
-        "Mes travaux couvrent l'apprentissage par transfert riemannien profond (pipeline PS-GREEN), les prédicteurs neurophysiologiques de la variabilité inter-sujets, l'inférence basée simulation pour un décodage sans calibration, et une architecture de réseau de neurones évolutive (GLL-CNN).",
-        "Je termine ma thèse et recherche un poste alliant traitement du signal, apprentissage automatique et neurosciences appliquées.",
+        "Je suis doctorant en troisième année, entre le laboratoire CNE (ISAE-SUPAERO) et le laboratoire LISN (INRIA-CNRS), sur le sujet : comprendre et traiter la variabilité inter-sujets et inter-sessions dans les BCI basées sur le c-VEP.",
+        "Mes recherches portent sur les interfaces cerveau-machine fondées sur les potentiels évoqués visuels modulés par code (c-VEP), avec un intérêt particulier pour la variabilité inter-sujets. Je cherche des combinaisons d'étapes de prétraitement et de classifieurs d'apprentissage profond permettant soit de limiter la baisse de précision lors du transfert, soit de raccourcir la phase de calibration sans sacrifier les performances. J'étudie également des prédicteurs neurophysiologiques des performances de la BCI. Pour comprendre et contrer cette variabilité, j'explore des approches d'apprentissage profond nouvelles et innovantes, comme les architectures croissantes ou l'inférence basée sur la simulation.",
+        "Mes travaux couvrent les algorithmes d'apprentissage profond, l'apprentissage par transfert riemannien profond, les prédicteurs neurophysiologiques de la variabilité inter-sujets, l'inférence basée sur la simulation pour un décodage sans calibration, et une architecture de réseau de neurones évolutive (GLL-CNN).",
+        "Je termine ma thèse et recherche un poste alliant traitement du signal, apprentissage automatique et analyse de données dans un domaine appliqué comme les neurosciences, la santé ou le jeu vidéo - idéalement un poste au croisement de plusieurs de mes centres d'intérêt.",
       ],
-      interests: ["Interfaces cerveau-machine (EEG)","c-VEP","Variabilité inter-sujets",
-        "Apprentissage par transfert","Géométrie riemannienne","Inférence basée simulation",
+      interests: ["Interfaces cerveau-machine (EEG)","c-VEP","Variabilité inter-sujets","Séries temporelles","Analyse de données",
+        "Apprentissage par transfert","Géométrie riemannienne","Inférence basée simulation","Apprentissage profond","Santé","Jeux vidéo",
         "Réseaux de neurones","Traitement du signal"],
       skills: [
-        { group:"Langages & outils", items:["Python","PyTorch","NumPy / SciPy","MNE-Python","LaTeX","Git"] },
-        { group:"Méthodes", items:["Traitement du signal EEG","Géométrie riemannienne","Apprentissage par transfert","Inférence basée simulation","Deep learning"] },
-        { group:"Langues", items:["Français (langue maternelle)","Anglais (courant)"] },
+        { group:"Langages & outils", items:["Python","PyTorch","TensorFlow","MNE-Python","WandB","LaTeX","Git","Java","C"] },
+        { group:"Méthodes", items:["Traitement du signal EEG","Géométrie riemannienne","Apprentissage par transfert","Inférence basée simulation","Apprentissage profond","Analyse de données"] },
+        { group:"Compétences transversales", items:["Travail en équipe","Gestion du stress","Prise de parole en public","Gestion de projet","Autonomie","Prise de décision","Curiosité"] },
+        { group:"Langues", items:["Français (langue maternelle)","Anglais (courant)","Allemand (débutant)","Japonais (débutant)"] },
       ],
     },
 
     work: {
       title: "Mes travaux",
-      lead: "Publications et projets de rescherche issus de mes travaux de thèse.",
+      lead: "Publications et projets de recherche issus de mes travaux de thèse.",
       publications: [
         { year:"2026", type:"Article", title:"Neurophysiological screening of individual variability for robust decoding in c-VEP-based BCI",
-          authors:"Velut Sébastien, Thielen Jordy, Chevallier Sylvain, Corsi Marie-Constance, Dehais Féréderic", venue:"Imaging Neuroscience",
+          authors:"Velut Sébastien, Thielen Jordy, Chevallier Sylvain, Corsi Marie-Constance, Dehais Frédéric", venue:"Imaging Neuroscience",
           links:{ DOI:"https://direct.mit.edu/imag/article/doi/10.1162/IMAG.a.1172/135435/Neurophysiological-screening-of-individual" } },
         { year:"2026", type:"Proceedings-Conference", title:"Fast-Calibrated c-VEP BCI with Comfort-Optimized Stimulation for Robust Control on Screen and Immersive VR Using Semi-Dry EEG",
           authors:"Frederic Dehais, Emilio Maggi, Jules Gomel, Juan Torre Tresols, Pietro Cimarosto, Sebastien Velut and Kalou Cabrera Castillos", venue:"10th Graz BCI Conference 2026",
@@ -400,7 +427,7 @@ const DATA = {
         { year:"2024", type:"Proceedings-Conference", title:"Deep Riemannian Neural Architectures for Domain Adaptation in Burst cVEP-based Brain Computer Interface",
           authors:"Velut Sébastien, Chevallier Sylvain, Corsi Marie-Constance, Dehais Frédéric", venue:"ESANN 2024 proceedings",
           links:{ DOI:"https://doi.org/10.14428/esann/2024.ES2024-112"} },
-        { year:"2024", type:"Poser-Conference", title:"Implementation of a passive code-VEP Brain Computer Interface with transparent flickers",
+        { year:"2024", type:"Poster-Conference", title:"Implementation of a passive code-VEP Brain Computer Interface with transparent flickers",
           authors:"Pietro Cimarosto, Kalou Cabrera Castillos, Sébastien Velut, Raphaëlle N Roy, Frédéric Dehais", venue:"CORTICO 2024",
           links:{ HAL:"https://hal.science/hal-05326338/document"} },
         { year:"2024", type:"Poster-Conference", title:"Passive code-VEP based Brain Computer Interface to tag attention",
@@ -411,11 +438,11 @@ const DATA = {
           links:{ arXiv:"https://arxiv.org/abs/2404.15319", Code:"https://moabb.neurotechx.com/docs/index.html" } },
       ],
       projects: [
-        { title:"PS-GREEN", text:"Pipeline de d'apprentissage profond par transfer Riemannien pour du décodage inter-sujet en EEG.", links:{ Code:"#", Paper:"#" } },
-        { title:"GLL-CNN", text:"Une architecture neuronale croissante pour la classification d'interface cerveau machine basé sur les c-VEP.", links:{ Code:"#" } },
-        { title:"Calibration-free decoding", text:"Inférence basé sur la simulation pour enlever la phase de calibration dans une interface cerveau machine", links:{ Paper:"#" } },
-        { title:"BIDS transformation",text:"Transformation de deux bases de données d'experimentations d'ICM utilisant l'EEG sous le format BIDS.",links:{Datasets:"#"}},
-        { title:"MOABB",text:"Ajout de base de donnée d'Interface cerveau machine basé sur les c-VEP dans la plus grose library de benchmark pour les ICM en EEG.", links:{Code:"https://moabb.neurotechx.com/docs/index.html"}}
+        { title:"PS-GREEN", text:"Pipeline d'apprentissage profond par transfert riemannien pour le décodage inter-sujets en EEG.", links:{ Code:"#", Paper:"#" } },
+        { title:"GLL-CNN", text:"Architecture neuronale évolutive pour la classification d'interfaces cerveau-machine basées sur le c-VEP.", links:{ Code:"#" } },
+        { title:"Décodage sans calibration", text:"Inférence basée sur la simulation pour supprimer la phase de calibration d'une interface cerveau-machine.", links:{ Paper:"#" } },
+        { title:"Transformation BIDS", text:"Conversion de deux jeux de données d'expériences d'ICM en EEG au format BIDS.", links:{Datasets:"#"}},
+        { title:"MOABB", text:"Ajout de jeux de données d'ICM basées sur le c-VEP à la plus grande bibliothèque de benchmark pour les ICM en EEG.", links:{Code:"https://moabb.neurotechx.com/docs/index.html"}}
       ],
       otherPublications: [
         { year:"2026", type:"Article", title:"Changes in biofield measures and experienced states during meditation and breathwork practices: an uncontrolled feasibility study",
@@ -447,44 +474,70 @@ const DATA = {
 
     career: {
       title: "Parcours",
-      lead: "Expérience, formation et activités académiques — y compris ce qui ne tient pas sur un CV d'une page.",
+      lead: "Expérience professionnelle, formation et activités académiques.",
       experience: [
-        { period:"2022 — 2025", role:"Doctorant", org:"ISAE-SUPAERO", location:"Toulouse, FR",
-          points:["Conception de pipelines de décodage EEG c-VEP et de méthodes de transfert inter-sujets.",
-                  "Développement du pipeline PS-GREEN et de l'architecture GLL-CNN.",
-                  "Encadrement de stagiaires et collaboration avec des équipes cliniques."] },
-        { period:"Été 2021", role:"Stage de recherche", org:"Laboratoire / Entreprise", location:"Ville, FR",
-          points:["Description courte de la mission (à remplacer)."] },
+        { period:"Nov. 2023 - Nov. 2026", role:"Doctorant", org:"ISAE-SUPAERO", location:"Toulouse, FR",
+          points:["Conception de pipelines de décodage pour des BCI basées c-VEP (données de séries temporelles) et de méthodes de transfert inter-sujets.",
+                  "Développement d'architectures et de cadres d'apprentissage profond inédits.",
+                  "Enseignement, présentations orales, rédaction d'articles et collaboration en équipe sur des projets GitHub.",
+                  "Conférences : ESANN, Graz BCI, IJCNN, CORTICO, NeuroErgonomics."] },
+        { period:"Oct. 2022 - Août 2023", role:"Gestionnaire de données", org:"Institut Pasteur", location:"Paris, FR",
+          points:["Création et gestion d'une base de données pour un projet européen sur l'autisme, partagée entre plusieurs centres cliniques.",
+                  "Accompagnement de cliniciens et de chercheurs à travers l'Europe sur les bonnes pratiques de saisie et de maintenance des données."] },
+        { period:"Avr. 2022 - Sep. 2022", role:"Stage de fin d'études : reconnaissance des émotions par caméra infrarouge", org:"TNO", location:"Soesterberg, NL",
+          points:["Développement d'algorithmes de détection des émotions à partir de capteurs multimodaux à l'aide de l'IA.",
+                  "Contribution à plusieurs projets dans différents domaines.",
+                  "Collaboration avec des personnes d'horizons variés et co-rédaction d'un article scientifique."] 
+        },
+        {period:"Mars 2021 - Juil. 2021", role:"Stage : développement d'une interface BCI", org:"ISAE-SUPAERO", location:"Toulouse, FR",
+          points:["Développement d'une application en C pour améliorer les performances d'une étude BCI.",
+                  "Développement d'une expérience BCI sous Unity pour le suivi de l'état mental de pilotes.",
+                  "Collaboration avec une entreprise externe."] 
+        },
+        {period:"Sep. 2020 - Fév. 2021", role:"Stage : analyse scientifique des performances du X-IFU", org:"IRAP", location:"Toulouse, FR",
+          points:["Étude des performances du X-IFU pour l'observation d'objets astronomiques compacts et brillants.",
+                  "Étude, analyse et simulation des spectres obtenus avec le X-IFU."] 
+        },
+        {period:"Mars 2020 - Août 2021", role:"Stage : développement d'un outil de simulation de duel de missiles", org:"MBDA", location:"Le Plessis-Robinson, FR",
+          points:["Étude de la capacité de manœuvre (accélération et décélération) d'un missile antibalistique.",
+                  "Simulation de duels et présentation des résultats."] 
+        }
       ],
       education: [
-        { period:"2022 — 2025", degree:"Doctorat — Interfaces cerveau-machine", org:"ISAE-SUPAERO", location:"Toulouse, FR",
-          detail:"Thèse : variabilité inter-sujets dans les BCI passives et réactives basées c-VEP." },
-        { period:"2020 — 2022", degree:"Master — (intitulé)", org:"Université / École", location:"Ville, FR",
-          detail:"Mention, spécialité, faits marquants (à remplacer)." },
+        { period:"Nov. 2023 - Nov. 2026", degree:"Doctorat - Informatique", org:"ISAE-SUPAERO", location:"Toulouse, FR",
+          detail:"Thèse : comprendre et traiter la variabilité inter-sujets et inter-sessions dans les BCI passives et réactives basées sur le c-VEP." },
+        { period:"2018 - 2022", degree:"Diplôme d'ingénieur", org:"ISAE-SUPAERO", location:"Toulouse, FR",
+          detail:"Formation généraliste avec spécialisations en astrophysique, neurosciences et intelligence artificielle." },
+        { period:"2016 - 2018", degree:"Classes préparatoires aux grandes écoles (CPGE)", org:"Lycée Carnot", location:"Dijon, FR",
+          detail:"Préparation intensive en mathématiques et physique." },
       ],
       talks: [
-        { period:"2024", title:"Présentation orale — variabilité inter-sujets en c-VEP", org:"Conférence X, Ville" },
-        { period:"2023", title:"Travaux dirigés — Traitement du signal", org:"ISAE-SUPAERO" },
+        { period:"2026", title:"Poster - Perspectives de l'inférence basée simulation pour les BCI basées c-VEP", org:"Graz BCI Conference 2026, Graz" },
+        { period:"2026", title:"Poster - Un réseau de neurones évolutif pour traiter la variabilité inter-sujets", org:"IJCNN 2026, Maastricht" },
+        { period:"2026", title:"Poster - Inférence basée simulation pour les BCI basées c-VEP", org:"CORTICO 2026, Lille" },
+        { period:"2025", title:"Enseignement", org:"Université Paris-Saclay et ISAE-SUPAERO" },
+        { period:"2024", title:"Présentation orale - Un classifieur riemannien profond pour les BCI basées c-VEP", org:"ESANN 2024, Bruges" },
       ],
       awards: [
-        { period:"2023", title:"Bourse / prix (à remplacer)", org:"Organisme" },
+        { period:"2026", title:"Travel Award (bourse de déplacement)", org:"ENNS - IJCNN 2026" },
       ],
     },
 
     hobbies: {
       title: "Loisirs",
-      lead: "Quelques activités que j'aime en dehors du labo. (À remplacer par les tiennes.)",
+      lead: "Quelques activités que j'aime en dehors du labo.",
       items: [
-        { title:"Loisir un", text:"Une phrase sur ce que tu aimes et pourquoi." },
-        { title:"Loisir deux", text:"Une phrase sur ce que tu aimes et pourquoi." },
-        { title:"Loisir trois", text:"Une phrase sur ce que tu aimes et pourquoi." },
+        { title:"Jeux vidéo", text:"J'adore jouer aux jeux vidéo, seul ou avec des amis. Pour moi, ce sont des espaces où je peux satisfaire ma curiosité, mettre mon cerveau au défi avec des énigmes ou me sortir de situations complexes. Des jeux solo comme Hollow Knight, Ori and the Blind Forest ou Outer Wilds me poussent à me dépasser, tandis que des jeux d'équipe comme League of Legends, Far Far West ou Baldur's Gate 3 m'obligent à adapter mon jeu à des amis ou à des inconnus. D'autres, comme Mecha Chameleon, sont un formidable terrain de créativité. En somme, les jeux vidéo sont une merveilleuse façon de progresser tout en explorant mille mondes différents." },
+        { title:"Cuisine", text:"La cuisine est mon deuxième loisir préféré. J'aime découvrir des plats nouveaux et variés de toutes les origines, et c'est justement pour cela que j'aime aussi cuisiner. Cuisiner me permet de découvrir de nouvelles recettes et des associations d'ingrédients que je n'aurais jamais imaginées. Cela m'a appris la rigueur de suivre chaque étape, tout en laissant place à l'improvisation. Et surtout, je cuisine pour ceux que j'aime - l'un de ses plus beaux avantages." },
+        { title:"Sport", text:"Quelle meilleure devise que « un esprit sain dans un corps sain » ? Le sport me pousse à me dépasser et renforce mon mental. J'ai joué au football, et pendant quelques années au basket-ball, au judo et au squash. Aujourd'hui, j'aime courir et faire de la musculation pour rester en forme." },
+        { title:"Crochet", text:"Le crochet est un loisir que j'ai découvert récemment. Il m'a appris à persévérer et à ne pas abandonner face aux difficultés, à suivre chaque étape avec précision et à continuer même sans résultat visible immédiat. J'adore voir une création prendre vie peu à peu." },
       ],
     },
   },
 };
 
 /* =========================================================================
-   4) RENDU & NAVIGATION — Ne pas modifier (sauf si tu sais ce que tu fais).
+   4) RENDU & NAVIGATION - Ne pas modifier (sauf si tu sais ce que tu fais).
    ========================================================================= */
 const $ = (s)=>document.querySelector(s);
 const esc = (s)=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
